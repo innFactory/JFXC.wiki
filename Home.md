@@ -2,10 +2,10 @@
 
 
 ## Tutorials
-* TypedTextField
-* TimeTextField
-* KeyValueTableView
-* Keyboard
+* Textfields
+* ComboBoxes
+* KeyValueTable
+* [Keyboard](https://github.com/Jonato/JFXC/wiki/KeyboardFX)
 * [BarcodeView](https://github.com/Jonato/JFXC/wiki/BarcodeView)
 
 ## Credits
