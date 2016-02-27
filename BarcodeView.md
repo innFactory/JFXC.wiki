@@ -7,7 +7,7 @@ Sample JavaView
 BarcodeView barcodeView = new BarcodeView(BarcodeEncoding.XYZ, INIT_STRING);
 ```
 
-Wrapper Barcodes:
+Supported Barcodes Encodings:
 - CHANNEL_CODE,
 - CODABAR,
 - CODE_11,
