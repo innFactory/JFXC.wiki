@@ -9,3 +9,12 @@ typedTextField.setValidator(TextFieldValidator.BIG_INT);
 TypedTextField typedTextField2 = new TypedTextField();
 typedTextField2.setValidator(TextFieldValidator.DOUBLE);
 ```
+
+TimeTextField allows only time input. (HH:mm and HH:mm:ss)
+```JAVA
+/**HourMinTextField**/
+HourMinTextField timeTextField = new HourMinTextField();
+
+/**HourMinTextField**/
+HourMinSecTextField fullTimeTextField = new HourMinSecTextField();
+```
