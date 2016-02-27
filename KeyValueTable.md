@@ -19,7 +19,7 @@ KeyValueTableView is a customized generic TableView for Key/Value Pairs. The con
         nachnamen.add("Ribery");
         nachnamen.add("Robben");
 
-
+        //CREATE KEY / VALUE PAIRS 
         ArrayList<Pair<String, ArrayList<String>>> data = new ArrayList<>();
         data.add(new Pair<>("vornamen", vornamen));
         data.add(new Pair<>("nachnamen", nachnamen));
@@ -28,6 +28,7 @@ KeyValueTableView is a customized generic TableView for Key/Value Pairs. The con
 
         keyValueTableView.setAllItems(FXCollections.observableArrayList(data));
 
+        //DONT SHOW THE skippedKeys ArrayList in output
         ArrayList<String> skippedKeys = new ArrayList<>();
         skippedKeys.add("Ausblenden");
         skippedKeys.add("Ausblenden 2");
