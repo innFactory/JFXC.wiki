@@ -3,7 +3,7 @@
 
 ## Tutorials
 * [Textfields](https://github.com/Jonato/JFXC/wiki/Textfields)
-* ComboBoxes
+* [ComoBoxes](https://github.com/Jonato/JFXC/wiki/ComboBoxes)
 * KeyValueTable
 * [Keyboard](https://github.com/Jonato/JFXC/wiki/KeyboardFX)
 * [BarcodeView](https://github.com/Jonato/JFXC/wiki/BarcodeView)
