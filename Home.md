@@ -10,5 +10,5 @@
 * [Info Classes](https://github.com/Jonato/JFXC/wiki/Info-Classes)
 
 ## Credits
-Tobias Jonas <Founder> <a href="http://twitter.com/Twitob3" class="twitter-follow-button" data-show-count="false">Follow @Twitob3</a>
-<script src="http://platform.twitter.com/widgets.js" type="text/javascript"></script>
+Tobias Jonas &lt;Founder&gt; <a href="http://twitter.com/Twitob3">[TWITTER]</a> | <a href="https://www.xing.com/profile/Tobias_Jonas">[XING]</a> | <a href="https://www.linkedin.com/in/tobiasjonas">[LINKED IN]</a>
+
