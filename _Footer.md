@@ -1,1 +1,1 @@
-(c) 2016 [Jonaot IT Solutions](https://jonato.de)
+(c) 2016 [Jonaot IT Solutions](https://jonato.de) | <a href="https://twitter.com/jonatoDE" class="twitter-follow-button" data-show-count="false">Follow on Twitter</a> | <a href="https://www.facebook.com/JonatoIT" title="Jonato IT @ Facebook">Follow on Facebook</a>
